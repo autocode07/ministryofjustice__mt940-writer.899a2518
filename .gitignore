@@ -1,0 +1,20 @@
+# compiled
+__pycache__/
+*.mo
+*.po~
+*.pot
+*.py[cod]
+
+# packaging
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# testing
+.coverage
+.tox/
+
+# environments
+env/
+venv/
