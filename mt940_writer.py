@@ -4,6 +4,8 @@ VERSION = (0, 6)
 __version__ = '.'.join(map(str, VERSION))
 
 
+from enum import Enum
+
 class TransactionType(Enum):
     miscellaneous = 'NMSC'
     interest_f = 'FINT'
