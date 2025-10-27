@@ -89,7 +89,9 @@ class TransactionAdditionalInfo:
         return bool(self.information)
 
 class Statement:
-    def __init__(self, reference_number, account, statement_number, opening_balance, closing_balance, transactions):
+    def __init__(self, reference_number, account, statement_number,
+        opening_balance, closing_balance, transactions):
+        """TODO: Implement this function"""
         self.reference_number = reference_number
         self.account = account
         self.statement_number = statement_number
