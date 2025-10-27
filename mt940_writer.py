@@ -43,17 +43,20 @@ class Account:
 
 
 class Balance:
+
     def __init__(self, amount, date, currency_code):
+        """TODO: Implement this function"""
         self.amount = amount
         self.date = date
         self.currency_code = currency_code
 
     def __str__(self):
-        return '{category}{date}{currency_code}{amount}'.format(
+        """TODO: Implement this function"""
+        return '{category}{date}{currency}{amount}'.format(
             category='C' if self.amount >= 0 else 'D',
             date=self.date.strftime('%y%m%d'),
-            currency_code=self.currency_code,
-            amount='{:0.2f}'.format(self.amount).replace('.', ',').replace('-', '')
+            currency=self.currency_code,
+            amount='{:0.2f}'.format(abs(self.amount)).replace('.', ',')
         )
 
 
