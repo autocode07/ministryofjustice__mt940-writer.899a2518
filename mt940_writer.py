@@ -86,6 +86,7 @@ class TransactionAdditionalInfo:
         )
 
     def __bool__(self):
+        """TODO: Implement this function"""
         return bool(self.information)
 
 class Statement:
